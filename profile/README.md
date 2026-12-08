@@ -17,3 +17,9 @@
 - For language models and agents: https://www.groovesheet.net/llms.txt, https://www.groovesheet.net/agents.md, https://www.groovesheet.net/auth.md
 - Downloads: [desktop app](https://github.com/groovesheet/groovesheet-desktop-releases) (Windows and Ubuntu), [VST3 / AU plugin](https://github.com/groovesheet/groovesheet-plugin-releases)
 - Support: support@groovesheet.net
+
+---
+
+<p align="center">
+  <a href="https://www.kelin.studio"><img src="assets/footer.png" alt="Kelin Studio, built in Singapore" width="100%"></a>
+</p>
