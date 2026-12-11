@@ -1,5 +1,5 @@
 <p align="center">
-  <a href="https://www.groovesheet.net"><img src="assets/banner.png" alt="GrooveSheet, audio in, sheet music out" width="100%"></a>
+  <a href="https://www.groovesheet.net"><img src="assets/banner.png" alt="GrooveSheet: music learning, accessible to all" width="100%"></a>
 </p>
 
 [GrooveSheet](https://www.groovesheet.net) turns a recording into sheet music for drums, piano, guitar (with tab) and bass, a chord chart, isolated stems and editable MIDI, and keeps a public library of thousands of songs already transcribed. Built by Kelin Studio Pte. Ltd., Singapore.
